@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Hiring Process - Elevate</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem;
+    }
+
+    .company-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--glass-border);
+      border-radius: 1rem;
+      padding: 2rem;
+      transition: all var(--transition-normal);
+      cursor: pointer;
+    }
+
+    .company-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(99, 102, 241, 0.4);
+      box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
+    }
+
+    .c-header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .c-logo {
+      width: 70px;
+      height: 70px;
+      border-radius: 1rem;
+      background: var(--bg-tertiary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
+
+    .c-title h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .c-details h4 {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.8rem;
+    }
+
+    .process-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .step {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .step-number {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-content {
+      font-size: 0.95rem;
+    }
+
+    .criteria {
+      background: var(--bg-primary);
+      padding: 1rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--glass-border);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-rocket text-gradient"></i><span>Elevate</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="prep.html">Preparation</a></li>
+        <li><a href="companies.html" class="active">Companies</a></li>
+        <li><a href="dsa.html">DSA Sheet</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary">Profile</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header style="margin-top: var(--nav-height); padding: 4rem 0 2rem; background: var(--bg-secondary); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+      <h1 class="heading-lg" style="margin-bottom: 1rem;">Company <span class="text-gradient">Hiring Processes</span></h1>
+      <p class="text-secondary" style="font-size: 1.1rem; max-width: 600px;">
+        Demystifying the recruitment process. Learn about exam patterns, syllabus, and eligibility criteria for top tech giants.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="company-grid">
+        
+        <!-- Google -->
+        <div class="company-card">
+          <div class="c-header">
+            <div class="c-logo" style="background: linear-gradient(135deg, white, #e5e7eb);">
+              <i class="fa-brands fa-google" style="color: #4285F4;"></i>
+            </div>
+            <div class="c-title">
+              <h3>Google</h3>
+              <p class="text-secondary" style="font-size: 0.9rem;">Software Engineer (SWE)</p>
+            </div>
+          </div>
+          
+          <div class="c-details">
+            <h4>Interview Process</h4>
+            <div class="process-steps">
+              <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content"><strong>Online Assessment (OA):</strong> 2 Coding Questions (90 mins). Focus on DSA.</div>
+              </div>
+              <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content"><strong>Technical Phone Screen:</strong> 45 mins coding interview on Google Docs or CoderPad.</div>
+              </div>
+              <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content"><strong>Onsite / Virtual Loop:</strong> 3-4 Coding rounds, 1 System Design (if experienced), 1 Googleyness (Behavioral).</div>
+              </div>
+            </div>
+            
+            <h4>Eligibility & Criteria</h4>
+            <div class="criteria">
+              <ul style="list-style: disc; padding-left: 1rem; color: var(--text-secondary); font-size: 0.85rem;">
+                <li>B.Tech/M.Tech in CS or equivalent practical experience.</li>
+                <li>No strict CGPA cutoff, but > 7.5 preferred.</li>
+                <li>Strong command over Data Structures and Algorithms.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Amazon -->
+        <div class="company-card">
+          <div class="c-header">
+            <div class="c-logo" style="background: white;">
+              <i class="fa-brands fa-amazon" style="color: #FF9900;"></i>
+            </div>
+            <div class="c-title">
+              <h3>Amazon</h3>
+              <p class="text-secondary" style="font-size: 0.9rem;">SDE 1 / SDE 2</p>
+            </div>
+          </div>
+          
+          <div class="c-details">
+            <h4>Interview Process</h4>
+            <div class="process-steps">
+              <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content"><strong>Online Assessment (OA):</strong> 2 Coding Questions + Behavioral Questionnaire + Debugging (approx 2 hrs).</div>
+              </div>
+              <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content"><strong>Technical Rounds:</strong> 3-4 Rounds focusing heavily on DSA, Problem Solving, and CS Fundamentals.</div>
+              </div>
+              <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content"><strong>Bar Raiser Round:</strong> Combination of technical and Amazon's 16 Leadership Principles (LP).</div>
+              </div>
+            </div>
+            
+            <h4>Eligibility & Criteria</h4>
+            <div class="criteria">
+              <ul style="list-style: disc; padding-left: 1rem; color: var(--text-secondary); font-size: 0.85rem;">
+                <li>B.E / B.Tech in CS/IT or related field.</li>
+                <li>Consistent academic record (65%+ or 6.5+ CGPA).</li>
+                <li>Familiarity with Amazon Leadership Principles is crucial.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meta -->
+        <div class="company-card">
+          <div class="c-header">
+            <div class="c-logo" style="background: #0668E1;">
+              <i class="fa-brands fa-meta" style="color: white;"></i>
+            </div>
+            <div class="c-title">
+              <h3>Meta</h3>
+              <p class="text-secondary" style="font-size: 0.9rem;">Enterprise Engineer</p>
+            </div>
+          </div>
+          
+          <div class="c-details">
+            <h4>Interview Process</h4>
+            <div class="process-steps">
+              <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content"><strong>Initial Screen:</strong> Recruiter call followed by a 45-min coding test (Medium/Hard level).</div>
+              </div>
+              <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content"><strong>Coding Rounds:</strong> 2 rounds (45 mins each) using CoderPad. Requires clean, bug-free, optimal code fast.</div>
+              </div>
+              <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content"><strong>System Design & Behavioral:</strong> High-level system architecture and Jedi (behavioral constraint) round.</div>
+              </div>
+            </div>
+            
+            <h4>Eligibility & Criteria</h4>
+            <div class="criteria">
+              <ul style="list-style: disc; padding-left: 1rem; color: var(--text-secondary); font-size: 0.85rem;">
+                <li>Degree in Computer Science or similar technical field.</li>
+                <li>Experience with software development environments.</li>
+                <li>Speed and code optimization are key.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>&copy; 2026 Elevate Network. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

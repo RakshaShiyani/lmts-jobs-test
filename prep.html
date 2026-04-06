@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Preparation - Elevate</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .prep-layout {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 3rem;
+    }
+
+    .prep-nav {
+      position: sticky;
+      top: 100px;
+    }
+
+    .prep-nav ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .prep-nav a {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      color: var(--text-secondary);
+      transition: all var(--transition-fast);
+      border: 1px solid transparent;
+    }
+
+    .prep-nav a:hover, .prep-nav a.active {
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      border-color: var(--glass-border);
+    }
+
+    .prep-nav a i {
+      font-size: 1.2rem;
+      width: 24px;
+      text-align: center;
+    }
+
+    .topic-section {
+      margin-bottom: 4rem;
+      scroll-margin-top: 100px;
+    }
+
+    .topic-header {
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .resource-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--glass-border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .resource-card:hover {
+      border-color: var(--accent-secondary);
+    }
+
+    .resource-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .resource-title {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .resource-desc {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      flex-grow: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .prep-layout {
+        grid-template-columns: 1fr;
+      }
+      .prep-nav {
+        position: relative;
+        top: 0;
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-rocket text-gradient"></i><span>Elevate</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="prep.html" class="active">Preparation</a></li>
+        <li><a href="companies.html">Companies</a></li>
+        <li><a href="dsa.html">DSA Sheet</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary">Profile</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header style="margin-top: var(--nav-height); padding: 4rem 0 2rem; background: var(--bg-secondary); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+      <h1 class="heading-lg" style="margin-bottom: 1rem;">Comprehensive <span class="text-gradient">Preparation Modules</span></h1>
+      <p class="text-secondary" style="font-size: 1.1rem; max-width: 600px;">
+        Curated study materials, formula sheets, and practice sets to help you ace every round of your technical interview.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container prep-layout">
+      
+      <!-- Sticky Navigation Sidebar -->
+      <aside class="prep-nav">
+        <ul>
+          <li><a href="#aptitude" class="active"><i class="fa-solid fa-calculator" style="color: var(--success);"></i> Quantitative Aptitude</a></li>
+          <li><a href="#technical"><i class="fa-solid fa-laptop-code" style="color: var(--warning);"></i> Technical Concepts</a></li>
+          <li><a href="#hr"><i class="fa-solid fa-comments" style="color: var(--danger);"></i> HR & Behavioral</a></li>
+        </ul>
+      </aside>
+
+      <!-- Content Area -->
+      <main>
+        
+        <!-- Aptitude Section -->
+        <div id="aptitude" class="topic-section">
+          <div class="topic-header">
+            <h2 class="heading-md">Quantitative Aptitude & Reasoning</h2>
+            <p class="text-secondary" style="margin-top: 0.5rem;">Often the first filtering round. Master math, logic, and patterns.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(16, 185, 129, 0.1); color: var(--success);">
+                <i class="fa-solid fa-file-invoice"></i>
+              </div>
+              <h3 class="resource-title">Ultimate Formula Sheet</h3>
+              <p class="resource-desc">A 10-page cheat sheet containing all necessary formulas for probability, permutations, speed-distance-time, etc.</p>
+              <button class="btn btn-outline" style="width: 100%;">View Notes</button>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(16, 185, 129, 0.1); color: var(--success);">
+                <i class="fa-solid fa-stopwatch"></i>
+              </div>
+              <h3 class="resource-title">Topic-wise Practice Tests</h3>
+              <p class="resource-desc">Timed mock tests focusing on logical reasoning, verbal ability, and quantitative analysis.</p>
+              <button class="btn btn-primary" style="width: 100%;">Start Practice</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Section -->
+        <div id="technical" class="topic-section">
+          <div class="topic-header">
+            <h2 class="heading-md">Core Technical Concepts</h2>
+            <p class="text-secondary" style="margin-top: 0.5rem;">CS fundamentals frequently tested in interviews.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--warning);">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <h3 class="resource-title">DBMS & SQL</h3>
+              <p class="resource-desc">Notes on Normalization, ACID properties, Joins, and 50+ common SQL queries.</p>
+              <button class="btn btn-outline" style="width: 100%;">Study Notes</button>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--warning);">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h3 class="resource-title">Computer Networks</h3>
+              <p class="resource-desc">OSI Model, TCP/IP, Routing Protocols, and Network Security basics.</p>
+              <button class="btn btn-outline" style="width: 100%;">Study Notes</button>
+            </div>
+             <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--warning);">
+                <i class="fa-brands fa-linux"></i>
+              </div>
+              <h3 class="resource-title">Operating Systems</h3>
+              <p class="resource-desc">Process management, Deadlocks, Memory management, and synchronization.</p>
+              <button class="btn btn-outline" style="width: 100%;">Study Notes</button>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--warning);">
+                <i class="fa-solid fa-code-branch"></i>
+              </div>
+              <h3 class="resource-title">System Design Core</h3>
+              <p class="resource-desc">Intro to scalability, CAP theorem, Load Balancing, and Caching mechanisms.</p>
+              <button class="btn btn-outline" style="width: 100%;">Study Notes</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HR Section -->
+        <div id="hr" class="topic-section">
+          <div class="topic-header">
+            <h2 class="heading-md">HR & Behavioral</h2>
+            <p class="text-secondary" style="margin-top: 0.5rem;">Soft skills, culture fit, and psychological evaluation.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(239, 68, 68, 0.1); color: var(--danger);">
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3 class="resource-title">The STAR Method</h3>
+              <p class="resource-desc">How to structure your answers using Situation, Task, Action, and Result.</p>
+              <button class="btn btn-outline" style="width: 100%;">Read Guide</button>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon" style="background: rgba(239, 68, 68, 0.1); color: var(--danger);">
+                <i class="fa-solid fa-clipboard-question"></i>
+              </div>
+              <h3 class="resource-title">Top 50 HR Questions</h3>
+              <p class="resource-desc">"Tell me about yourself", "Why this company?", "Strengths/Weaknesses".</p>
+              <button class="btn btn-primary" style="width: 100%;">View Cheat Sheet</button>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>&copy; 2026 Elevate Network. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Smooth scrolling & active state for sidebar links
+    const sidebarLinks = document.querySelectorAll('.prep-nav a');
+    const sections = document.querySelectorAll('.topic-section');
+
+    sidebarLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        sidebarLinks.forEach(l => l.classList.remove('active'));
+        e.currentTarget.classList.add('active');
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (pageYOffset >= sectionTop - 150) {
+          current = section.getAttribute('id');
+        }
+      });
+      sidebarLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

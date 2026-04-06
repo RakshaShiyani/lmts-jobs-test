@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elevate - The Premium Job & Prep Portal</title>
+  <meta name="description" content="Find your dream job and prepare for top tier interviews with our comprehensive DSA, Aptitude, and HR resources.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-rocket text-gradient"></i><span>Elevate</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="prep.html">Preparation</a></li>
+        <li><a href="companies.html">Companies</a></li>
+        <li><a href="dsa.html">DSA Sheet</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline" style="margin-right: 0.5rem;">Log In</a>
+        <a href="#" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="section hero" style="margin-top: calc(var(--nav-height) + 2rem); min-height: 80vh; display: flex; align-items: center;">
+    <div class="container">
+      <div class="grid grid-cols-2 gap-4 items-center">
+        <div class="hero-content">
+          <span class="badge" style="display: inline-block; padding: 0.25rem 0.75rem; background: rgba(99, 102, 241, 0.1); color: var(--accent-primary); border-radius: 2rem; font-size: 0.85rem; font-weight: 600; margin-bottom: 1.5rem; border: 1px solid rgba(99, 102, 241, 0.2);">
+            🚀 Launching Careers
+          </span>
+          <h1 class="heading-xl" style="margin-bottom: 1.5rem;">
+            Your Journey to <br> <span class="text-gradient">Top Tech Companies</span> Starts Here.
+          </h1>
+          <p class="text-secondary" style="font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px;">
+            A unified platform to find premium jobs, master DSA, read company specific hiring processes, and refine your interview skills.
+          </p>
+          <div class="flex gap-2">
+            <a href="jobs.html" class="btn btn-primary">Explore Jobs <i class="fa-solid fa-arrow-right" style="margin-left: 0.5rem;"></i></a>
+            <a href="dsa.html" class="btn btn-outline">Start DSA Sheet</a>
+          </div>
+          
+          <div class="stats flex gap-4" style="margin-top: 3rem; border-top: 1px solid var(--glass-border); padding-top: 1.5rem;">
+            <div>
+              <h4 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary);">500+</h4>
+              <span class="text-secondary" style="font-size: 0.85rem;">Active Jobs</span>
+            </div>
+            <div>
+              <h4 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary);">300+</h4>
+              <span class="text-secondary" style="font-size: 0.85rem;">DSA Patterns</span>
+            </div>
+            <div>
+              <h4 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary);">50+</h4>
+              <span class="text-secondary" style="font-size: 0.85rem;">Company Profiles</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-image" style="position: relative;">
+          <!-- Placeholder dynamic effect instead of an image, showing a floating glass card effect -->
+          <div class="glass-card" style="padding: 3rem; position: relative; z-index: 2; transform: rotate(-2deg); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);">
+            <div class="flex items-center gap-2" style="margin-bottom: 1.5rem;">
+               <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #f59e0b, #ef4444); display:flex; align-items: center; justify-content:center;">
+                  <i class="fa-brands fa-google text-primary" style="color: white;"></i>
+               </div>
+               <div>
+                 <h4 style="font-size: 1.1rem; line-height: 1;">Software Engineer</h4>
+                 <span class="text-secondary" style="font-size: 0.85rem;">Google · Remote</span>
+               </div>
+            </div>
+            <div class="flex gap-1" style="margin-bottom: 2rem;">
+              <span style="background: rgba(255,255,255,0.05); padding: 0.25rem 0.6rem; border-radius: 0.25rem; font-size: 0.75rem; color: var(--text-secondary);">React</span>
+              <span style="background: rgba(255,255,255,0.05); padding: 0.25rem 0.6rem; border-radius: 0.25rem; font-size: 0.75rem; color: var(--text-secondary);">System Design</span>
+              <span style="background: rgba(255,255,255,0.05); padding: 0.25rem 0.6rem; border-radius: 0.25rem; font-size: 0.75rem; color: var(--text-secondary);">DSA</span>
+            </div>
+            <a href="#" class="btn btn-primary" style="width: 100%;">Apply Now</a>
+          </div>
+          
+          <div class="glass-card" style="position: absolute; bottom: -2rem; right: -2rem; z-index: 3; padding: 1.5rem; display: flex; align-items:center; gap: 1rem; transform: rotate(3deg);">
+             <div style="width: 50px; height: 50px; border-radius: 50%; border: 2px solid var(--success); display:flex; align-items: center; justify-content:center;">
+                <i class="fa-solid fa-check text-success" style="color: var(--success); font-size: 1.5rem;"></i>
+             </div>
+             <div>
+                <p style="font-weight: 700;">Arrays & Hashing</p>
+                <p class="text-secondary" style="font-size: 0.85rem;">15/15 Completed</p>
+             </div>
+          </div>
+          
+           <!-- Abstract shapes behind -->
+          <div style="position: absolute; top: 10%; right: 10%; width: 300px; height: 300px; background: var(--accent-primary); border-radius: 50%; filter: blur(80px); z-index: 1; opacity: 0.3;"></div>
+          <div style="position: absolute; bottom: 10%; left: 10%; width: 250px; height: 250px; background: var(--accent-secondary); border-radius: 50%; filter: blur(80px); z-index: 1; opacity: 0.3;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Matrix -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2 class="heading-lg" style="margin-bottom: 1rem;">One Platform. <br><span class="text-gradient">Endless Opportunities.</span></h2>
+        <p class="text-secondary" style="max-width: 600px; margin: 0 auto;">Everything you need to secure a job at a top product-based company is right here.</p>
+      </div>
+      
+      <div class="grid grid-cols-3 gap-4">
+        <!-- Feature 1 -->
+        <a href="jobs.html" class="glass-card" style="display: block;">
+           <div style="width: 60px; height: 60px; background: rgba(99, 102, 241, 0.1); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; color: var(--accent-primary); font-size: 1.5rem;">
+             <i class="fa-solid fa-briefcase"></i>
+           </div>
+           <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Premium Job Board</h3>
+           <p class="text-secondary" style="font-size: 0.95rem;">Access curated openings at top tech companies. Filter by role, tech stack, and experience.</p>
+        </a>
+        
+        <!-- Feature 2 -->
+        <a href="dsa.html" class="glass-card" style="display: block;">
+           <div style="width: 60px; height: 60px; background: rgba(139, 92, 246, 0.1); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; color: var(--accent-secondary); font-size: 1.5rem;">
+             <i class="fa-solid fa-code"></i>
+           </div>
+           <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Dedicated DSA Sheet</h3>
+           <p class="text-secondary" style="font-size: 0.95rem;">Topic-wise structured problems from Arrays to Dynamic Programming to crack coding rounds.</p>
+        </a>
+
+        <!-- Feature 3 -->
+        <a href="companies.html" class="glass-card" style="display: block;">
+           <div style="width: 60px; height: 60px; background: rgba(236, 72, 153, 0.1); border-radius: 1rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; color: var(--accent-tertiary); font-size: 1.5rem;">
+             <i class="fa-solid fa-building"></i>
+           </div>
+           <h3 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Company Profiles</h3>
+           <p class="text-secondary" style="font-size: 0.95rem;">Detailed syllabus, exam patterns, and eligibility criteria for FAANG and Fortune 500s.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preparation Module Highlight -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cols-2 gap-4 items-center">
+        <div>
+           <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop" style="border-radius: 1rem; box-shadow: var(--glass-shadow); border: 1px solid var(--glass-border);" alt="Preparation">
+        </div>
+        <div style="padding-left: 2rem;">
+          <h2 class="heading-lg" style="margin-bottom: 1.5rem;">Comprehensive <span class="text-gradient">Preparation</span></h2>
+          <p class="text-secondary" style="margin-bottom: 2rem;">Don't let aptitude or HR rounds surprise you. We provide short, effective notes and practice problems for all dimensions of the interview process.</p>
+          
+          <ul style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <li class="flex items-center gap-2">
+               <div style="width: 40px; height: 40px; background: rgba(16, 185, 129, 0.1); border-radius: 50%; display:flex; align-items:center; justify-content:center; color: var(--success);"><i class="fa-solid fa-calculator"></i></div>
+               <div>
+                 <h4 style="font-size: 1.05rem;">Quantitative Aptitude</h4>
+                 <p class="text-secondary" style="font-size: 0.85rem;">Formula sheet and timed practice problems.</p>
+               </div>
+            </li>
+            <li class="flex items-center gap-2">
+               <div style="width: 40px; height: 40px; background: rgba(245, 158, 11, 0.1); border-radius: 50%; display:flex; align-items:center; justify-content:center; color: var(--warning);"><i class="fa-solid fa-laptop-code"></i></div>
+               <div>
+                 <h4 style="font-size: 1.05rem;">Technical Concepts</h4>
+                 <p class="text-secondary" style="font-size: 0.85rem;">Core CS fundamentals (OS, DBMS, CN).</p>
+               </div>
+            </li>
+            <li class="flex items-center gap-2">
+               <div style="width: 40px; height: 40px; background: rgba(239, 68, 68, 0.1); border-radius: 50%; display:flex; align-items:center; justify-content:center; color: var(--danger);"><i class="fa-solid fa-comments"></i></div>
+               <div>
+                 <h4 style="font-size: 1.05rem;">HR & Behavioral</h4>
+                 <p class="text-secondary" style="font-size: 0.85rem;">STAR method answers and common HR queries.</p>
+               </div>
+            </li>
+          </ul>
+          
+          <a href="prep.html" class="btn btn-outline" style="margin-top: 2rem;">View Prep Guides</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+            <i class="fa-solid fa-rocket text-gradient"></i><span>Elevate</span>
+          </a>
+          <p class="text-secondary" style="font-size: 0.95rem; max-width: 250px;">
+            Empowering engineers to land their dream jobs with the best preparation resources and job board.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="jobs.html">Job Board</a></li>
+            <li><a href="dsa.html">DSA Tracker</a></li>
+            <li><a href="prep.html">Prep Notes</a></li>
+            <li><a href="companies.html">Company Hiring</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <div class="flex gap-1" style="font-size: 1.5rem;">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elevate Network. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

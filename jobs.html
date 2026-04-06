@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobs - Elevate Job Portal</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .job-page-layout {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    
+    .filter-section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--glass-border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      position: sticky;
+      top: 100px;
+    }
+
+    .filter-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-group h4 {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      cursor: pointer;
+    }
+
+    .checkbox-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-primary);
+      cursor: pointer;
+    }
+
+    .checkbox-item span {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .job-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--glass-border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      transition: all var(--transition-normal);
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .job-card:hover {
+      border-color: rgba(99, 102, 241, 0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+
+    .company-logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 0.75rem;
+      background: var(--bg-tertiary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .job-info {
+      flex: 1;
+    }
+
+    .job-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .job-meta {
+      display: flex;
+      gap: 1.5rem;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .job-meta i {
+      color: var(--accent-primary);
+      margin-right: 0.3rem;
+    }
+
+    .job-tags {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .job-tag {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 0.25rem 0.75rem;
+      border-radius: 1rem;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      border: 1px solid var(--glass-border);
+    }
+
+    .job-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .posted-time {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Range slider styles */
+    input[type=range] {
+      width: 100%;
+      margin: 10px 0;
+    }
+
+    @media (max-width: 900px) {
+      .job-page-layout {
+        grid-template-columns: 1fr;
+      }
+      .filter-section {
+        position: relative;
+        top: 0;
+      }
+      .job-card {
+        flex-direction: column;
+      }
+      .job-actions {
+        align-items: flex-start;
+        flex-direction: row;
+        width: 100%;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-rocket text-gradient"></i><span>Elevate</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html" class="active">Jobs</a></li>
+        <li><a href="prep.html">Preparation</a></li>
+        <li><a href="companies.html">Companies</a></li>
+        <li><a href="dsa.html">DSA Sheet</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary">Profile</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Job Header -->
+  <header style="margin-top: var(--nav-height); padding: 4rem 0 2rem; background: var(--bg-secondary); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+      <h1 class="heading-lg" style="margin-bottom: 1rem;">Find your <span class="text-gradient">Dream Job</span></h1>
+      <p class="text-secondary" style="font-size: 1.1rem; max-width: 600px;">
+        Browse through thousands of premium tech roles at top product companies. Apply filters to narrow down your search.
+      </p>
+      
+      <!-- Search Bar -->
+      <div style="margin-top: 2rem; display: flex; gap: 1rem; max-width: 800px;">
+        <div style="flex: 1; position: relative;">
+          <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+          <input type="text" placeholder="Job title, keywords, or company" style="width: 100%; padding: 1rem 1rem 1rem 3rem; background: var(--bg-primary); border: 1px solid var(--glass-border); border-radius: 0.5rem; color: white; font-size: 1rem; outline: none; font-family: inherit;">
+        </div>
+        <button class="btn btn-primary" style="padding: 0 2rem;">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Job Portal Content -->
+  <section class="section">
+    <div class="container job-page-layout">
+      
+      <!-- Filters Sidebar -->
+      <aside class="filter-section">
+        <div class="flex justify-between items-center" style="margin-bottom: 2rem; border-bottom: 1px solid var(--glass-border); padding-bottom: 1rem;">
+          <h3 style="font-size: 1.25rem;">Filters</h3>
+          <span style="color: var(--accent-primary); font-size: 0.85rem; cursor: pointer;">Clear All</span>
+        </div>
+
+        <div class="filter-group">
+          <h4>Job Type</h4>
+          <label class="checkbox-item"><input type="checkbox" checked> <span>Full-time</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>Internship</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>Contract</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>Part-time</span></label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Work Mode</h4>
+          <label class="checkbox-item"><input type="checkbox" checked> <span>Remote</span></label>
+          <label class="checkbox-item"><input type="checkbox" checked> <span>Hybrid</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>On-site</span></label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Experience Level</h4>
+          <label class="checkbox-item"><input type="checkbox" checked> <span>Entry Level (0-2 Yrs)</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>Mid Level (3-5 Yrs)</span></label>
+          <label class="checkbox-item"><input type="checkbox"> <span>Senior Level (5+ Yrs)</span></label>
+        </div>
+      </aside>
+
+      <!-- Jobs Feed -->
+      <main>
+        <div class="flex justify-between items-center" style="margin-bottom: 1.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 600;">Showing 124 roles</h2>
+          <select style="background: var(--bg-secondary); border: 1px solid var(--glass-border); color: white; padding: 0.5rem 1rem; border-radius: 0.5rem; outline: none; cursor: pointer; font-family: inherit;">
+            <option>Most Relevant</option>
+            <option>Recent First</option>
+            <option>Highest Salary</option>
+          </select>
+        </div>
+
+        <!-- Job Card 1 -->
+        <div class="job-card">
+          <div class="company-logo" style="background: linear-gradient(135deg, white, #e5e7eb);">
+            <i class="fa-brands fa-google" style="color: #4285F4;"></i>
+          </div>
+          <div class="job-info">
+            <h3 class="job-title">Software Engineer II, Frontend</h3>
+            <div class="job-meta">
+              <span><i class="fa-solid fa-building"></i> Google</span>
+              <span><i class="fa-solid fa-location-dot"></i> Remote, USA</span>
+              <span><i class="fa-solid fa-sack-dollar"></i> $150k - $200k</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">React</span>
+              <span class="job-tag">TypeScript</span>
+              <span class="job-tag">System Design</span>
+              <span class="job-tag">3+ Yrs Exp</span>
+            </div>
+          </div>
+          <div class="job-actions">
+             <i class="fa-regular fa-bookmark" style="color: var(--text-secondary); cursor: pointer; font-size: 1.25rem;"></i>
+             <div style="text-align: right;">
+                <p class="posted-time" style="margin-bottom: 0.5rem;">Posted 2 days ago</p>
+                <button class="btn btn-primary">Apply Now</button>
+             </div>
+          </div>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div class="job-card">
+          <div class="company-logo" style="background: linear-gradient(135deg, #111, #333);">
+            <i class="fa-brands fa-apple" style="color: white;"></i>
+          </div>
+          <div class="job-info">
+            <h3 class="job-title">Backend Developer - iCloud services</h3>
+            <div class="job-meta">
+              <span><i class="fa-solid fa-building"></i> Apple</span>
+              <span><i class="fa-solid fa-location-dot"></i> Cupertino, CA (Hybrid)</span>
+              <span><i class="fa-solid fa-sack-dollar"></i> $160k - $220k</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">Go</span>
+              <span class="job-tag">Distributed Systems</span>
+              <span class="job-tag">Kubernetes</span>
+            </div>
+          </div>
+          <div class="job-actions">
+             <i class="fa-regular fa-bookmark" style="color: var(--text-secondary); cursor: pointer; font-size: 1.25rem;"></i>
+             <div style="text-align: right;">
+                <p class="posted-time" style="margin-bottom: 0.5rem;">Posted 5 days ago</p>
+                <button class="btn btn-outline">Apply Now</button>
+             </div>
+          </div>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div class="job-card">
+          <div class="company-logo" style="background: #0072b1;">
+            <i class="fa-brands fa-linkedin-in" style="color: white; font-size: 1.8rem;"></i>
+          </div>
+          <div class="job-info">
+            <h3 class="job-title">SDE-1 (Recent Graduates)</h3>
+            <div class="job-meta">
+              <span><i class="fa-solid fa-building"></i> LinkedIn</span>
+              <span><i class="fa-solid fa-location-dot"></i> Remote</span>
+              <span><i class="fa-solid fa-sack-dollar"></i> $120k - $140k</span>
+            </div>
+            <div class="job-tags">
+              <span class="job-tag">Java</span>
+              <span class="job-tag">Spring Boot</span>
+              <span class="job-tag">Entry Level</span>
+            </div>
+          </div>
+          <div class="job-actions">
+             <i class="fa-regular fa-bookmark" style="color: var(--text-secondary); cursor: pointer; font-size: 1.25rem;"></i>
+             <div style="text-align: right;">
+                <p class="posted-time" style="margin-bottom: 0.5rem;">Posted 1 week ago</p>
+                <button class="btn btn-outline">Apply Now</button>
+             </div>
+          </div>
+        </div>
+
+      </main>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>&copy; 2026 Elevate Network. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
